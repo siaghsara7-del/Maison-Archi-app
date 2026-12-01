@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "MAISON ARCHI",
+    "slug": "maison-archi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/maison_archi_logo.png",
+    "scheme": "maisonarchi",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/maison_archi_logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FAF7F2"
+    },
+    "android": {
+      "package": "com.maisonarchi.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/maison_archi_logo.png",
+        "backgroundColor": "#FAF7F2"
+      },
+      "permissions": [
+        "android.permission.INTERNET"
+      ],
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.maisonarchi.app"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "00000000-0000-0000-0000-000000000000"
+      }
+    }
+  }
+}

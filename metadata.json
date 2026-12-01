@@ -1,0 +1,8 @@
+{
+  "name": "MAISON ARCHI",
+  "description": "Studio d'architecture d'intérieur, aménagement, construction, ameublement, décoration et design 3D — Application mobile Android React Native Expo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
